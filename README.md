@@ -94,16 +94,15 @@ pytest • Selenium • Leaflet.js • Chart.js
 
 **Technologies:** Django, MySQL, pytest, Selenium.
 
-### 🌦️ TripCast
-**Weather-Aware Trip Planner**
+### 📝 Online Quiz System
+**Timed Quiz & Result Tracking Platform**
 
-- Built a trip planner that uses live forecasts from the Open-Meteo APIs.
-- Cached forecast data in MySQL to reduce repeated API calls.
-- Added an interactive Leaflet map, Chart.js expense charts and shareable trip links.
+- Developed a quiz application with user registration, login, timed quizzes, and automatic submission when the countdown ends.
+- Designed Django models such as Quiz, Question, Choice, Attempt, and AttemptAnswer to store quiz data and submitted answers.
+- Implemented server-side score calculation, answer review, attempt history, and per-quiz leaderboards.
+- Customized Django Admin for quiz content management and implemented authentication and CSRF protection.
 
-**Technologies:** Django, MySQL, Leaflet.js, Chart.js, Open-Meteo API.
-
-
+**Technologies:** Python, Django, HTML, CSS, JavaScript, MySQL.
 
 ## 🎓 Education
 
