@@ -28,7 +28,6 @@ I enjoy designing clean backends, working with relational databases, writing aut
 </tr>
 </table>
 
----
 
 ## 🌐 Connect With Me
 
