@@ -147,12 +147,11 @@ Interested in knowing more about my education, technical skills, projects, and p
 
 </div>
 
----
+
 
 <div align="center">
 
-### 💡 "Turning ideas into code, and code into meaningful solutions."
-
+### 💡✨ "Turning ideas into code, and code into meaningful solutions." 🚀💻
 ⭐ Thanks for visiting my GitHub profile!
 
 </div>
