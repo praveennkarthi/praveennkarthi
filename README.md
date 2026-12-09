@@ -151,7 +151,7 @@ Interested in knowing more about my education, technical skills, projects, and p
 
 <div align="center">
 
-### 💡 "Building today, learning every day, improving with every project."
+### 💡 "Turning ideas into code, and code into meaningful solutions."
 
 ⭐ Thanks for visiting my GitHub profile!
 
