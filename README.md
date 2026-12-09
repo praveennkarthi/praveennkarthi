@@ -4,7 +4,7 @@
     <img src="https://img.shields.io/badge/🚀_VIEW_MY_PORTFOLIO-Click_Here-blue?style=for-the-badge&logo=github" />
   </a>
 </p>
- **Python Full Stack Developer | Django Developer | Web Developer**
+<h3><strong>Python Full Stack Developer | Django Developer | Web Developer</strong></h3>
 
 <table>
 <tr>
