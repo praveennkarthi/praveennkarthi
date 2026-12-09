@@ -131,7 +131,7 @@ Periyar University
 
 Interested in knowing more about my education, technical skills, projects, and professional background?
 
-📥 **[View My Resume](./Praveen_Py_Dev.pdf)**
+📥 [View My Resume](./Praveen_Py_Dev.pdf)
 
 
 
