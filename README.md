@@ -11,7 +11,6 @@
 <td valign="top">
 
 I'm an **MCA graduate (2025)** and **Python Full Stack Developer Intern**, building web applications with **Django** and **Flask**.
-
 I enjoy designing clean backends, working with relational databases, writing automated tests, and building responsive interfaces. I'm looking for an **entry-level Python Developer** role where I can keep learning and contribute to real products.
 
 - 🌍 Location: Bangalore, India
