@@ -113,7 +113,7 @@ Gnanamani College of Technology (Anna University)
 
 **Bachelor of Computer Applications (BCA)**
 
-Periyar University
+Sengunthar Arts and Science College (Periyar University)
 
 2023
 
