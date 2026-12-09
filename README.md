@@ -19,7 +19,7 @@ I enjoy designing clean backends, working with relational databases, writing aut
 - 🎯 Focused on writing clean, tested and maintainable code
 - 🔭 Next up: a Mini Issue Tracker (Flask + MySQL)
 - 🤝 Open to entry-level roles and collaboration
-- 📧 Email: your-email@gmail.com
+- 📧 Email: praveenn.karthi@gmail.com
 
 </td>
 <td valign="top">
