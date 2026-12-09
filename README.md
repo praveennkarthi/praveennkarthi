@@ -42,7 +42,7 @@ I enjoy designing clean backends, working with relational databases, writing aut
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
----
+
 
 ## 🛠️ Technical Skills
 
@@ -80,7 +80,7 @@ Django ORM, Authentication, Admin, Forms and Unit Testing
 
 pytest • Selenium • Leaflet.js • Chart.js
 
----
+
 
 ## 🚀 Featured Projects
 
@@ -103,7 +103,7 @@ pytest • Selenium • Leaflet.js • Chart.js
 
 **Technologies:** Django, MySQL, Leaflet.js, Chart.js, Open-Meteo API.
 
----
+
 
 ## 🎓 Education
 
@@ -119,7 +119,7 @@ Periyar University
 
 2023
 
----
+
 
 ## 📜 Certifications & Training
 
@@ -127,7 +127,6 @@ Periyar University
 - AWS In-Plant Training
 - MongoDB, Node.js & React Workshop – VEI Technologies
 
----
 
 ## 📄 My Resume
 
@@ -135,7 +134,7 @@ Interested in knowing more about my education, technical skills, projects, and p
 
 📥 **[View My Resume](./Praveen_K_Resume.pdf)**
 
----
+
 
 ## 📊 GitHub Statistics
 
